@@ -1,0 +1,2 @@
+model,games,scored_games,wins,win_rate,invalid_games,invalid_turns,invalid_answers,questions_asked,false_guesses,unknown_replies,answerer_selected_unknown,timeout_losses,errors,mean_turns_on_wins
+gemini-4-neon-xhigh,100,100,99,0.99,0,0,0,2520,28,27,27,0,0,26.232323232323232

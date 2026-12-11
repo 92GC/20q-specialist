@@ -1,0 +1,2 @@
+model,games,scored_games,wins,win_rate,invalid_games,invalid_turns,invalid_answers,questions_asked,false_guesses,unknown_replies,answerer_selected_unknown,timeout_losses,guesser_error_losses,errors,mean_turns_on_wins
+amazon/ergo-1.0,100,100,47,0.47,1,1,0,3555,280,57,56,0,17,0,32.829787234042556

@@ -1,0 +1,18 @@
+[
+  {
+    "model": "gpt-6.2-astra",
+    "games": 100,
+    "scored_games": 100,
+    "wins": 80,
+    "win_rate": 0.8,
+    "invalid_games": 0,
+    "invalid_turns": 0,
+    "invalid_answers": 0,
+    "questions_asked": 3161,
+    "false_guesses": 249,
+    "unknown_replies": 53,
+    "answerer_selected_unknown": 53,
+    "errors": 0,
+    "mean_turns_on_wins": 31.125
+  }
+]

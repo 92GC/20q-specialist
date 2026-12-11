@@ -1,0 +1,20 @@
+[
+  {
+    "model": "moonshotai/kimi-k3.1-pro",
+    "games": 100,
+    "scored_games": 100,
+    "wins": 68,
+    "win_rate": 0.68,
+    "invalid_games": 0,
+    "invalid_turns": 0,
+    "invalid_answers": 0,
+    "questions_asked": 3467,
+    "false_guesses": 118,
+    "unknown_replies": 19,
+    "answerer_selected_unknown": 19,
+    "timeout_losses": 0,
+    "guesser_error_losses": 7,
+    "errors": 0,
+    "mean_turns_on_wins": 30.41176470588235
+  }
+]

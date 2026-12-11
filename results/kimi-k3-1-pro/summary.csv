@@ -1,0 +1,2 @@
+model,games,scored_games,wins,win_rate,invalid_games,invalid_turns,invalid_answers,questions_asked,false_guesses,unknown_replies,answerer_selected_unknown,timeout_losses,guesser_error_losses,errors,mean_turns_on_wins
+moonshotai/kimi-k3.1-pro,100,100,68,0.68,0,0,0,3467,118,19,19,0,7,0,30.41176470588235
